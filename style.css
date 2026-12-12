@@ -1,0 +1,236 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f5f5f5;
+    color: #333;
+}
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+.header {
+    background: #1769aa;
+    padding: 8px 5%;
+    border-bottom: 1px solid #145b96;
+}
+.header h2 {
+    color: white;
+    margin: 0;
+    font-size: 20px;
+}
+.header p {
+    margin: 2px 0 0;
+    color: white;
+    font-size: 13px;
+}
+.navbar {
+    background-color: #ddd;
+    padding: 8px 15px;
+    text-align: right;
+}
+.navbar a {
+    color: #222;
+    text-decoration: none;
+    margin-right: 16px;
+}
+.navbar a:hover {
+    text-decoration: underline;
+}
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 20px auto;
+    min-height: 430px;
+}
+.box {
+    background: white;
+    border: 1px solid #ddd;
+    padding: 18px;
+    margin-bottom: 18px;
+}
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+.card {
+    background: white;
+    border: 1px solid #ddd;
+    padding: 18px;
+    flex: 1;
+    min-width: 170px;
+}
+input, select, textarea {
+    width: 100%;
+    padding: 9px;
+    margin: 6px 0 13px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+}
+textarea {
+    min-height: 75px;
+}
+button, .button {
+    background: #333;
+    color: white;
+    padding: 9px 15px;
+    border: 0;
+    text-decoration: none;
+    cursor: pointer;
+    display: inline-block;
+}
+button:hover, .button:hover {
+    background: #555;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    margin-top: 12px;
+}
+th, td {
+    border: 1px solid #ddd;
+    padding: 9px;
+    text-align: left;
+    vertical-align: top;
+}
+th {
+    background: #eee;
+}
+.message {
+    background: #e8f5e9;
+    padding: 10px;
+}
+.error {
+    background: #ffebee;
+    padding: 10px;
+}
+.small {
+    color: #666;
+    font-size: 13px;
+}
+.footer {
+    background: white;
+    color: #333;
+    text-align: center;
+    padding: 16px;
+    margin-top: 25px;
+}
+.actions form {
+    display: inline-block;
+}
+.login-card {
+    max-width: 620px;
+    margin: 40px auto;
+    padding: 38px;
+    background: white;
+    border: 1px solid #e1e7e4;
+    border-radius: 18px;
+    box-shadow: 0 12px 32px rgba(28, 62, 47, 0.1);
+}
+.login-card h2 {
+    margin: 0 0 4px;
+    color: #183c2e;
+    font-size: 28px;
+    text-align: center;
+}
+.login-subtitle {
+    margin: 0 0 20px;
+    color: #666;
+    font-weight: bold;
+    text-align: center;
+}
+.login-form label {
+    display: block;
+    margin: 17px 0 7px;
+    color: #263d32;
+    font-weight: bold;
+}
+.login-form > input:not([type="hidden"]) {
+    width: 100%;
+    margin: 0;
+    padding: 14px;
+    border: 1px solid #d5ded8;
+    border-radius: 10px;
+    background: #eaf1fc;
+}
+.login-password-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding-right: 10px;
+    border: 1px solid #d5ded8;
+    border-radius: 10px;
+    background: #eaf1fc;
+}
+.login-password-row input {
+    flex: 1;
+    min-width: 0;
+    margin: 0;
+    padding: 14px;
+    border: 0;
+    border-radius: 10px;
+    background: transparent;
+}
+.login-password-row input:focus,
+.login-form > input:focus {
+    outline: 2px solid #32865f;
+    outline-offset: 2px;
+}
+.password-toggle {
+    padding: 8px;
+    color: #176344;
+    background: transparent;
+    font-weight: bold;
+}
+.password-toggle:hover {
+    color: #123f32;
+    background: transparent;
+}
+.login-error {
+    margin: 0 0 14px;
+    border-radius: 6px;
+}
+.login-submit {
+    width: 100%;
+    margin-top: 24px;
+    padding: 14px;
+    background: #246849;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: bold;
+}
+.login-submit:hover {
+    background: #174e35;
+}
+.login-register {
+    margin: 22px 0 0;
+    color: #68756e;
+    text-align: center;
+}
+.login-register a {
+    color: #176344;
+    font-weight: bold;
+    text-decoration: none;
+}
+.login-register a:hover {
+    text-decoration: underline;
+}
+@media (max-width: 680px) {
+    .login-card {
+        margin: 24px auto;
+        padding: 26px 22px;
+    }
+}
+@media print {
+    .navbar, button, .button, .footer {
+        display: none;
+    }
+    body {
+        background: white;
+    }
+    .container {
+        width: 100%;
+    }
+}
